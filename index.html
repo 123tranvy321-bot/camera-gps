@@ -79,7 +79,7 @@ function getGPS(){
   },err=>{
     const msgs={1:'Bạn chưa cho phép truy cập vị trí',2:'Không xác định được vị trí',3:'Hết thời gian chờ GPS'};
     $('location').textContent=msgs[err.code]||'Không lấy được vị trí';
-  },{enableHighAccuracy:true,timeout:15000,maximumAge:0});
+  },{enableHighAccuracy:false,timeout:8000,maximumAge:10000});
 }
 $('gps').addEventListener('click',getGPS);
 
